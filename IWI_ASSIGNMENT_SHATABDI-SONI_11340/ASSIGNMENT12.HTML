@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiline String using Template Literals</title>
+</head>
+<body>
+
+    <h2>Template Literal Example</h2>
+    <button onclick="showMessage()">Show Message</button>
+
+    <pre id="output"></pre>
+
+    <script>
+        function showMessage() {
+            const message = `Welcome to JavaScript!
+Template literals allow multiline strings.
+This is a 3-line message.`;
+
+            document.getElementById("output").innerText = message;
+        }
+    </script>
+
+</body>
+</html>

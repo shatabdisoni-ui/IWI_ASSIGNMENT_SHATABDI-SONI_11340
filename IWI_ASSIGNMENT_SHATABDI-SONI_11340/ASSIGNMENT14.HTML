@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Paragraph Text on Click</title>
+</head>
+<body>
+
+    <h2>Click Event Example</h2>
+
+    <p id="myParagraph">This is the original text.</p>
+
+    <button id="myButton">Click Me</button>
+
+    <script>
+        // Get references to the button and paragraph
+        const button = document.getElementById("myButton");
+        const paragraph = document.getElementById("myParagraph");
+
+        // Add click event to the button
+        button.addEventListener("click", () => {
+            paragraph.innerText = "The paragraph text has been changed!";
+        });
+    </script>
+
+</body>
+</html>

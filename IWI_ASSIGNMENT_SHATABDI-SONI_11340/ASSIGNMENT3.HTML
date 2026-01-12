@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Information Form</title>
+</head>
+<body>
+
+    <h2>User Information Form</h2>
+
+    <form>
+        <!-- Name -->
+        <label>Name:</label><br>
+        <input type="text" name="name" placeholder="Enter your name"><br><br>
+
+        <!-- Email -->
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="Enter your email"><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male<br>
+        <input type="radio" name="gender" value="Female"> Female<br>
+        <input type="radio" name="gender" value="Other"> Other<br><br>
+
+        <!-- Favorite Subject -->
+        <label>Favorite Subject:</label><br>
+        <select name="subject">
+            <option value="">--Select Subject--</option>
+            <option value="Math">Mathematics</option>
+            <option value="Science">Science</option>
+            <option value="Computer">Computer Science</option>
+            <option value="English">English</option>
+        </select><br><br>
+
+        <!-- Comment -->
+        <label>Comment:</label><br>
+        <textarea name="comment" rows="4" cols="30" placeholder="Write your comment here"></textarea><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Text Input Focus Effect</title>
+    <style>
+        input[type="text"] {
+            border: 1px solid gray;
+            padding: 8px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.4s, transform 0.4s;
+        }
+
+        input[type="text"]:focus {
+            border-color: brightgreen;
+            transform: rotate(1deg);
+        }
+    </style>
+</head>
+<body>
+
+    <input type="text" placeholder="Enter text here">
+
+</body>
+</html>
